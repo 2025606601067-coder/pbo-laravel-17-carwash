@@ -11,14 +11,14 @@ Aplikasi ini mengelola alur kerja harian tempat cuci mobil, mulai dari pencatata
     Kelas: B
     Program Studi: S1 Sistem dan Teknologi Informasi, Universitas Muhammadiyah Pringsewu (UMPRI)
 
-3. Teknologi yang Digunakan
+4. Teknologi yang Digunakan
     1. Bahasa Pemrograman: PHP ^8.2 (versi pada lingkungan pengembangan di file SQL dump: PHP 8.2.12)
     2. Framework Backend: Laravel ^12.0 (versi terpasang di composer.lock: v12.77.0)
     3. Database: MySQL / MariaDB (versi server pada file SQL dump: MariaDB 10.4.32, nama database: db_pbo_carwash)
     4. Frontend & Styling: Blade Template Engine, Tailwind CSS (CDN dan @tailwindcss/vite ^4.0.0), Alpine.js 3.x, Google Fonts (Plus Jakarta Sans dan JetBrains Mono)
     5. Tools Pendukung: Composer, Vite ^7.0.7, PHPUnit ^11.5.50 (terpasang 11.5.58), Laravel Tinker ^2.10.1 (terpasang v2.11.1)
 
-4. Daftar Fitur Aplikasi
+5. Daftar Fitur Aplikasi
     1. Autentikasi dan Hak Akses Berbasis Peran (RBAC)
        Login dan logout menggunakan sesi Laravel (AuthController), dilengkapi opsi ingat sesi masuk dan tombol tampil/sembunyikan kata sandi. Hak akses dibagi menjadi Administrator Studio (admin) dan Petugas Detailing & Bay (petugas) melalui Backed Enum UserRole dan middleware EnsureUserHasRole.
 
@@ -47,7 +47,7 @@ Aplikasi ini mengelola alur kerja harian tempat cuci mobil, mulai dari pencatata
     9. Antarmuka Responsif, Mode Gelap/Terang, dan Panduan Halaman
        Tata letak menyesuaikan layar desktop (tabel) dan perangkat mobile/tablet (kartu), dukungan tema gelap/terang tersimpan di localStorage, serta panel panduan penggunaan (tombol ?) di setiap halaman.
 
-5. Pemetaan Implementasi 14 Materi PBO
+6. Pemetaan Implementasi 14 Materi PBO
     1. Konsep Dasar PBO
        Penerapan pemodelan domain bisnis cuci mobil dan detailing dengan pemisahan tanggung jawab antar layer.
        Letak file: app/Domain/, app/Models/, app/Services/, app/Http/
@@ -135,7 +135,7 @@ Aplikasi ini mengelola alur kerja harian tempat cuci mobil, mulai dari pencatata
     - app/Http/Controllers/WashOrderController.php
     - app/Http/Controllers/ReportController.php
 
-6. Panduan Instalasi & Konfigurasi Database dari Awal
+7. Panduan Instalasi & Konfigurasi Database dari Awal
 
     Prasyarat:
     - PHP >= 8.2 dengan ekstensi pdo_mysql, mbstring, openssl, tokenizer, xml, ctype, dan json
@@ -182,7 +182,7 @@ Aplikasi ini mengelola alur kerja harian tempat cuci mobil, mulai dari pencatata
     Pengujian otomatis (opsional):
     php artisan test
 
-7. Screenshot Tampilan Aplikasi yang Berjalan
+8. Screenshot Tampilan Aplikasi yang Berjalan
     1. Halaman Login
        ![Halaman Login](docs/screenshots/login.png)
 
@@ -210,6 +210,6 @@ Aplikasi ini mengelola alur kerja harian tempat cuci mobil, mulai dari pencatata
     8. Laporan Keuangan dan Kinerja Petugas
        ![Laporan Keuangan](docs/screenshots/financial-reports.png)
 
-8. Tautan (Link) Video YouTube Demonstrasi
+9. Tautan (Link) Video YouTube Demonstrasi
     1. Link Video Demonstrasi Aplikasi dan Penjelasan 14 Materi PBO:
-       https://youtu.be/GANTI_DENGAN_ID_VIDEO_ANDA
+       https://youtu.be/jamzEmiWLxI
